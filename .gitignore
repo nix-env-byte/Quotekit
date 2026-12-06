@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+quotekit.db
+.streamlit/secrets.toml
